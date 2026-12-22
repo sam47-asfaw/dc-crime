@@ -1,11 +1,8 @@
-pandas
-numpy 
-scikit-learn
-seaborn
-matplot
-missingno
-mlflow
-catboost
-lightgbm
-mage
-django
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+lightgbm>=4.3
+# for the notebook and the tests
+matplotlib>=3.8
+jupyter
+pytest

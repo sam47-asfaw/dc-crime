@@ -1,0 +1,144 @@
+{
+  "incidents": 24535,
+  "offense_model": {
+    "scores": {
+      "Always guess the commonest": {
+        "accuracy": 0.449,
+        "macro_f1": 0.0775,
+        "log_loss": 1.4778
+      },
+      "Original random forest": {
+        "accuracy": 0.5264,
+        "macro_f1": 0.3065,
+        "log_loss": 2.5913
+      },
+      "LightGBM": {
+        "accuracy": 0.5682,
+        "macro_f1": 0.3478,
+        "log_loss": 1.0854
+      }
+    },
+    "per_class": [
+      {
+        "offense": "THEFT/OTHER",
+        "precision": 0.6205,
+        "recall": 0.8498,
+        "f1-score": 0.7173,
+        "n": 2657
+      },
+      {
+        "offense": "THEFT F/AUTO",
+        "precision": 0.4933,
+        "recall": 0.418,
+        "f1-score": 0.4526,
+        "n": 1330
+      },
+      {
+        "offense": "MOTOR VEHICLE THEFT",
+        "precision": 0.3919,
+        "recall": 0.2356,
+        "f1-score": 0.2943,
+        "n": 1023
+      },
+      {
+        "offense": "ROBBERY",
+        "precision": 0.6809,
+        "recall": 0.4673,
+        "f1-score": 0.5542,
+        "n": 443
+      },
+      {
+        "offense": "BURGLARY",
+        "precision": 0.383,
+        "recall": 0.0759,
+        "f1-score": 0.1268,
+        "n": 237
+      },
+      {
+        "offense": "ASSAULT W/DANGEROUS WEAPON",
+        "precision": 0.4529,
+        "recall": 0.4583,
+        "f1-score": 0.4556,
+        "n": 168
+      },
+      {
+        "offense": "HOMICIDE",
+        "precision": 0.3846,
+        "recall": 0.119,
+        "f1-score": 0.1818,
+        "n": 42
+      },
+      {
+        "offense": "SEX ABUSE",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "n": 17
+      }
+    ],
+    "n_train": 18613,
+    "n_test": 5917
+  },
+  "count_model": {
+    "scores": {
+      "City-wide average": {
+        "poisson_deviance": 1.2196,
+        "brier": 0.2311,
+        "auc": 0.5
+      },
+      "Average for the area": {
+        "poisson_deviance": 1.0959,
+        "brier": 0.2156,
+        "auc": 0.6537
+      },
+      "Poisson regression": {
+        "poisson_deviance": 1.0158,
+        "brier": 0.2042,
+        "auc": 0.7031
+      }
+    },
+    "calibration": [
+      {
+        "predicted": 0.12,
+        "observed": 0.1285
+      },
+      {
+        "predicted": 0.1756,
+        "observed": 0.2038
+      },
+      {
+        "predicted": 0.2112,
+        "observed": 0.223
+      },
+      {
+        "predicted": 0.2468,
+        "observed": 0.2608
+      },
+      {
+        "predicted": 0.2863,
+        "observed": 0.3156
+      },
+      {
+        "predicted": 0.3352,
+        "observed": 0.3608
+      },
+      {
+        "predicted": 0.3881,
+        "observed": 0.405
+      },
+      {
+        "predicted": 0.4445,
+        "observed": 0.4806
+      },
+      {
+        "predicted": 0.5179,
+        "observed": 0.5728
+      },
+      {
+        "predicted": 0.6386,
+        "observed": 0.6775
+      }
+    ],
+    "n_test": 11115
+  }
+}
